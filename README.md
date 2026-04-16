@@ -18,7 +18,7 @@ The tool was inspired by the community's desire to have control over their own D
 
 Since the game doesn't disclose its internal workings, and full reverse engineering would be prohibitively time-consuming, the pragmatic approach is to tweak the application to one's own discretion.
 
-![Inspiration](inspiration.png | =250x250)
+<img src="inspiration.png" alt="Inspiration" width="300" height="200">
 
 ## Quick start
 
@@ -41,6 +41,14 @@ loa-cracker run --config --dry-run
 loa-cracker tool list
 loa-cracker tool strings-in-rdata --input game.exe --output strings.txt
 ```
+
+## And then what happens?
+
+That depends on what you're trying to achieve. The first step is always analyzing the assembly and figuring out how to bend it to your will.
+
+For some, that's already enough.
+
+<img src="after_patch.png" alt="After patch" width="300" height="200">
 
 ## Architecture
 
